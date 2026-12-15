@@ -62,7 +62,7 @@ h6 {
 
 p {
     color: #f5ead4;
-    font-size: 17px;
+    font-size: 20px;
     font-family: Liberation serif;
     line-height: 1.4;
     text-align: justify;
@@ -154,6 +154,12 @@ h1 {
     flex-direction: column;
     justify-content: space-between;
     flex: 1;
+}
+
+.navigation-table {
+    width: 50%;
+    table-layout: fixed;
+    margin: 18px 0;
 }
 
 .titre-de-section{
